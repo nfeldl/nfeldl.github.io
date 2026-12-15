@@ -10,7 +10,7 @@ To get in touch, email [Nicole Feldl][nf] a brief statement of your research bac
 
 <h2 class="normal">For prospective undergraduate researchers</h2>
 
-The group has a limited number of openings for undergraduate researchers each year. Undergraduates interested in joining are expected to have taken EART 121 (The Atmosphere) or EART 124 (Modeling Earth's Climate), either of which provides the necessary background. They should also have coding experience (Python preferred), the ability to commit to research for at least one academic year, and a desire to learn how to do independent research.
+The group has a limited number of openings for undergraduate researchers each year. Undergraduates interested in joining are expected to have taken EART 121 (The Atmosphere) or EART 124 (Modeling Earth's Climate), either of which provides the necessary background. Priority will be given to students with coding experience (Python preferred), the ability to commit to research for at least one academic year, and a desire to learn how to do independent research.
 
 <h2 class="normal">For prospective graduate students</h2>
 
