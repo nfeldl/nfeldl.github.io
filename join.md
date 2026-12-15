@@ -4,23 +4,28 @@ title: join
 order: 5
 ---
 
-We are always glad to hear from researchers interested in pursuing quantitative, computational research in atmospheric or climate dynamics at the University of California, Santa Cruz. To get in touch, email [Nicole Feldl](https://eps.ucsc.edu/faculty/index.php?uid=nfeldl) a brief statement of your research background and interests, your CV, and your transcript (unless you are applying for a postdoc). Please also review the [group participation guide][guide].
+Research in the Climate Dynamics Group focuses on climate feedbacks and sensitivity, large-scale atmospheric circulations, polar amplification, and the atmospheric hydrologic cycle. We use hierarchical numerical modeling to expose the physical mechanisms underlying changes in past, present, and future climates. The research is quantitative and computational. A background in atmospheric or climate science, physics, or applied math is good preparation.
+
+To get in touch, email [Nicole Feldl][nf] a brief statement of your research background and interests and your CV. Our [group participation guide][guide] describes how the group works and what members can expect.
+
+<h2 class="normal">For prospective undergraduate researchers</h2>
+
+Undergraduates interested in research in the group are expected to have taken EART 121 (The Atmosphere) or EART 124 (Modeling Earth's Climate), either of which provides the necessary background. They should also have coding experience (Python preferred), the ability to commit to research for at least one academic year, and a desire to learn how to do independent research.
 
 <h2 class="normal">For prospective graduate students</h2>
 
-Please apply to the [graduate program in Earth and Planetary Sciences][epsgrad] and also consider applying for the [NSF Graduate Research Fellowship][nsfgrfp]. Note that we find it most equitable, efficient, and helpful to chat by phone or Zoom *after* applications have been received. If the application fee is an undue burden, fee waivers are available (details in link above); this will not affect how your application is assessed.
+The group is not recruiting graduate students for a Fall 2027 start. Check back in Fall 2027 for Fall 2028 positions. Prospective students should apply to the [graduate program in Earth and Planetary Sciences][epsgrad] and consider applying for the [NSF Graduate Research Fellowship][nsfgrfp]. When you get in touch, please include your transcript with your research statement and CV.
 
 <h2 class="normal">For prospective postdoctoral researchers</h2>
 
-Please let us know if you have an idea for collaboration. The following fellowships are recommended: [NOAA Climate and Global Change Postdoctoral Fellowship][noaacgc], [NSF AGS Postdoctoral Research Fellowship][nsfprf], [Schmidt Science Fellowship][schmidt], and the [UC President's Postdoctoral Fellowship][ucpres] for female and minority PhD recipients.
+Please reach out if you are interested in applying to postdoctoral fellowships to join our group. Potential fellowships include the [NOAA Climate and Global Change Postdoctoral Fellowship][noaacgc], the [NSF AGS Postdoctoral Research Fellowship][nsfprf] (U.S. citizens, nationals, and permanent residents), the [Schmidt Science Fellowship][schmidt] (focus on interdisciplinary research, requiring a university nomination), the [UC President's Postdoctoral Fellowship][ucpres], and the [Marie Skłodowska-Curie Global Postdoctoral Fellowship][mariecurie] (Europeans).
 
-[nsfgrfp]: https://www.nsfgrfp.org/
+[nsfgrfp]: https://www.nsf.gov/funding/initiatives/grfp
 [noaacgc]: https://cpaess.ucar.edu/cgc
-[nsfprf]: https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=12779&org=AGS&sel_org=AGS&from=fund
-[jsmfpf]: https://www.jsmf.org/apply/fellowship/
+[nsfprf]: https://www.nsf.gov/funding/opportunities/ags-prf-atmospheric-geospace-sciences-postdoctoral-research
 [schmidt]: https://schmidtsciencefellows.org/
 [ucpres]: https://ppfp.ucop.edu/info/
-[nasa]: https://nspires.nasaprs.com/external/solicitations/summary.do?solId=%7B913A7DEE-2747-6539-130C-0AB1E2322F42%7D&path=future&method=init
-[epsgrad]: https://eps.ucsc.edu/graduate/appl-adm.html
-[nf]: https://eps.ucsc.edu/faculty/Profiles/fac-only.php?uid=nfeldl
+[mariecurie]: https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2026
+[epsgrad]: https://eps.ucsc.edu/academics/graduate/prospective-students/
+[nf]: https://eps.ucsc.edu/people/?directoryprofilecruzid=nfeldl
 [guide]: public/feldl-group-manual.pdf 
